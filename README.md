@@ -3,6 +3,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Live Dataset](https://img.shields.io/badge/Live%20Index-esimcharts.com-blue)](https://esimcharts.com/en/esim-prices-worldwide)
 [![MCP Server](https://img.shields.io/badge/MCP-Streamable%20HTTP-green)](https://esimcharts.com/mcp)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=eSIM%20Charts&connectorUrl=https%3A%2F%2Fesimcharts.com%2Fmcp)
 
 Open dataset and public Model Context Protocol (MCP) server for **travel eSIM data prices worldwide**, published by [eSIM Charts](https://esimcharts.com/en).
 
@@ -102,7 +103,7 @@ curl -s -X POST https://esimcharts.com/mcp \
 
 ---
 
-## Live Index Editions (10 Languages)
+## Live Index Editions (11 Languages)
 
 - **English:** https://esimcharts.com/en/esim-prices-worldwide
 - **Deutsch:** https://esimcharts.com/esim-preise-weltweit
@@ -113,6 +114,7 @@ curl -s -X POST https://esimcharts.com/mcp \
 - **Polski:** https://esimcharts.com/pl/ceny-esim-na-swiecie
 - **Türkçe:** https://esimcharts.com/tr/dunya-esim-fiyatlari
 - **日本語:** https://esimcharts.com/ja/esim-prices-worldwide
+- **Português:** https://esimcharts.com/pt/precos-esim-mundo
 - **한국어:** https://esimcharts.com/ko/esim-prices-worldwide
 
 ---
