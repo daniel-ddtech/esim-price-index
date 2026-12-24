@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.esimcharts/esim-charts",
+  "title": "eSIM Charts",
+  "description": "Compare live travel eSIM data plans across 143 countries & regions and 33+ providers in 23 languages with daily-verified prices.",
+  "version": "1.0.0",
+  "websiteUrl": "https://esimcharts.com/en",
+  "repository": {
+    "url": "https://github.com/daniel-ddtech/esim-price-index",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://esimcharts.com/mcp"
+    }
+  ]
+}

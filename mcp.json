@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "esim-charts": {
+      "type": "http",
+      "url": "https://esimcharts.com/mcp"
+    }
+  }
+}
